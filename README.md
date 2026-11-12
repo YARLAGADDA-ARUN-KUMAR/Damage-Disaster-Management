@@ -55,6 +55,8 @@ The entire end-to-end pipeline is structured into 6 sequential, fully self-conta
    - Saves model checkpoints to `checkpoints/dual_head_siamese_best.pth` and `checkpoints/dual_head_efficientnet_b2_best.pth`.
 6. **[`06_model_evaluation.ipynb`](file:///d:/ML_Project/notebooks/06_model_evaluation.ipynb):**
    - Complete evaluation suite on 933 untouched test tiles: threshold calibration, multi-angle TTA, multi-backbone ensembling (ResNet-34 + EfficientNet-B2), object-level polygon vectorization (GeoJSON export), and polygon-guided cadastre evaluation.
+7. **[`07_custom_inference_testing.ipynb`](file:///d:/ML_Project/notebooks/07_custom_inference_testing.ipynb):**
+   - Interactive custom image testing: run the Ensemble + TTA + polygon majority voting pipeline on arbitrary pre/post disaster image pairs to generate visual damage overlays and GIS GeoJSON exports.
 
 ---
 
